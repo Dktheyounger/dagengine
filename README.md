@@ -13,35 +13,46 @@ Install the package:
 
 ```bash
 pip install dagengine
-
+```
 
 🧪 Development Setup (using uv)
 
+```bash
 uv venv
+```
 
 Windows:
+```bash
 .venv\Scripts\activate
+```
 
 Mac/Linux:
+```bash
 source .venv/bin/activate
+```
 
 Install in editable mode:
+```bash
 uv pip install -e ".[dev]"
-
+```
 
 ✅ Verify Installation
 
+```bash
 python -c "from dagengine import Task, Pipeline; print('dagengine import OK')"
+```
 
 If you see:
 
 dagengine import OK
 
-your setup is correct.
+Your setup is correct.
 
 🚀 Run Tests
 
+```bash
 pytest -q
+```
 
 
 🚀 Run Example
@@ -89,6 +100,7 @@ Development:
 
 📁 Project Structure
 
+```bash
 dagengine/
 ├── dagengine/
 │   ├── __init__.py
@@ -103,9 +115,11 @@ dagengine/
 ├── tests/
 ├── README.md
 ├── pyproject.toml
+```
 
 🧪 Example Usage
 
+```bash
 import asyncio
 from dagengine import Task, Pipeline
 
@@ -142,7 +156,7 @@ async def main():
     print(result)
 
 asyncio.run(main())
-
+```
 
 ⚠️ Status
 
