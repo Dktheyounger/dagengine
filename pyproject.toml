@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dagengine"
+version = "0.1.0"
+description = "A lightweight async DAG workflow engine for Python"
+readme = "README.md"
+requires-python = ">=3.8"
+authors = [
+    { name = "Daniel Kelsch" }
+]
+
+dependencies = []
+
+[project.optional-dependencies]
+dev = [
+    "pytest"
+]
+
+[tool.setuptools]
+packages = ["dagengine"]
